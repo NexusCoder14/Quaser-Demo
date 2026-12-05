@@ -173,9 +173,17 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#F7F8FA] text-[#0F172A] flex">
+      {/* Mobile Sidebar Backdrop */}
+      {sidebarOpen && (
+        <div
+          onClick={() => setSidebarOpen(false)}
+          className="fixed inset-0 z-[1050] bg-black/40 lg:hidden"
+        />
+      )}
+
       {/* Sidebar */}
       <aside
-        className={`fixed inset-y-0 left-0 z-30 w-60 bg-white border-r border-[#E5E7EB] flex flex-col justify-between transition-transform duration-200 lg:static lg:translate-x-0 ${
+        className={`fixed inset-y-0 left-0 z-[1100] w-60 bg-white border-r border-[#E5E7EB] flex flex-col justify-between transition-transform duration-200 lg:static lg:translate-x-0 ${
           sidebarOpen ? 'translate-x-0' : '-translate-x-full'
         }`}
       >

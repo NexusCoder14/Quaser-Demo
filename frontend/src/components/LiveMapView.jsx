@@ -126,8 +126,8 @@ export default function LiveMapView({ role, agentName, agents, borrowers, onSele
         )}
       </div>
 
-      <Card className="overflow-hidden">
-        <div className="h-[520px] w-full">
+      <Card className="overflow-hidden relative z-0 isolate">
+        <div className="h-[520px] w-full relative z-0">
           <MapContainer center={center} zoom={11} className="h-full w-full">
             <MapResizer />
             <TileLayer
