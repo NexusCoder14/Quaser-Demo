@@ -1,0 +1,41 @@
+[
+  {
+    "username": "aarav.sharma",
+    "password_hash": "1d35463ca5f0b88053fb002b53ca85d901c32e30af4f091e456333a6035c45c2",
+    "role": "Borrower",
+    "display_name": "Aarav Sharma",
+    "borrower_account": "LN-1001"
+  },
+  {
+    "username": "rohan.agent",
+    "password_hash": "1d35463ca5f0b88053fb002b53ca85d901c32e30af4f091e456333a6035c45c2",
+    "role": "Field Agent",
+    "display_name": "Rohan Kulkarni",
+    "agent_name": "Rohan Kulkarni"
+  },
+  {
+    "username": "vikram.agent",
+    "password_hash": "1d35463ca5f0b88053fb002b53ca85d901c32e30af4f091e456333a6035c45c2",
+    "role": "Field Agent",
+    "display_name": "Vikram Joshi",
+    "agent_name": "Vikram Joshi"
+  },
+  {
+    "username": "l1.manager",
+    "password_hash": "1d35463ca5f0b88053fb002b53ca85d901c32e30af4f091e456333a6035c45c2",
+    "role": "L1 Manager",
+    "display_name": "Meenakshi Rao (L1)"
+  },
+  {
+    "username": "l2.manager",
+    "password_hash": "1d35463ca5f0b88053fb002b53ca85d901c32e30af4f091e456333a6035c45c2",
+    "role": "L2 Manager",
+    "display_name": "Suresh Menon (L2)"
+  },
+  {
+    "username": "executive",
+    "password_hash": "1d35463ca5f0b88053fb002b53ca85d901c32e30af4f091e456333a6035c45c2",
+    "role": "Executive",
+    "display_name": "Rajiv Kapoor (Exec)"
+  }
+]

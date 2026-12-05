@@ -1,0 +1,3 @@
+account_number,name,phone,city,state,pin_code,overdue_amount,emi_amount,days_past_due,missed_emis
+LN-1001,Aarav Sharma,+91-9820110001,Mumbai,Maharashtra,400001,45000,15000,65,3
+LN-2001,Kiran Deshmukh,+91-9822990001,Pune,Maharashtra,411001,24000,12000,35,2
